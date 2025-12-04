@@ -1,0 +1,20 @@
+DevOps is a set of practices, tools, and a cultural philosophy that integrates software development and
+IT operations to deliver applications faster and more reliably. It involves breaking down 
+traditional silos between teams, fostering collaboration, and automating the software lifecycle through 
+a continuous loop of planning, coding, building, testing, releasing, and monitoring. 
+The core goal is to shorten the development life cycle, improve the quality of software, and increase the frequency of releases.
+
+Key aspects of DevOps
+
+Culture: Emphasizes a collaborative and shared responsibility between development and operations teams,shifting the mindset from "you build it, you run it". 
+
+Automation: Automates manual processes across the software development lifecycle, from testing and building to deployment and monitoring, to reduce errors and increase speed. 
+
+Continuous integration and continuous delivery (CI/CD): This is a central principle where code changes are automatically built, tested, and deployed frequently, ensuring a smooth and continuous workflow. 
+
+Feedback loops: Uses continuous monitoring and rapid feedback to identify and fix issues quickly, allowing for constant adaptation and improvement. 
+
+Tools: A wide array of tools are used for version control, CI/CD, testing, and monitoring to support the automated and integrated processes. 
+
+Shared ownership: Promotes the idea that both development and operations teams have a shared ownership of the application's success and are accountable for it throughout its lifecycle. 
+AI responses may include mistakes. Learn more
